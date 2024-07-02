@@ -40,6 +40,9 @@ After execute installation script, please reboot your WSL2 system to load kernel
 
 ```
 
+**NOTICE**
+Before install kernel headers and documents, you must install kernel modules first!
+
 wget https://github.com/Nevuly/WSL2-Linux-Kernel-Rolling/releases/download/linux-wsl-stable-**x.x.x**/bzImage-**arch**-optional_install.tar.gz
 (Please change latest version of kernel and select your architecture)
 
