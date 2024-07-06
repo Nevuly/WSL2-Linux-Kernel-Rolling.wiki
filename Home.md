@@ -12,9 +12,7 @@
 | Linux 6.2.x    | End Of Life |
 | Linux 6.1.x    | [End Of Life](https://github.com/Nevuly/WSL2-Linux-Kernel-Rolling-LTS/tree/wsl-6.1-lts-eol) |
 
-# I have some issue | I have discussion / question / suggestion | I want to request some feature
-
-Please visit [issue tab](https://github.com/Nevuly/WSL2-Rolling-Kernel-Issue/issues)
+# [Issue Report](https://github.com/Nevuly/WSL2-Rolling-Kernel-Issue/issues)
 
 # Kernel Modules and Kernel Headers installation guide
 
