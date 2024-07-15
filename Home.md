@@ -2,7 +2,8 @@
 
 | Kernel Version | Status |
 |:--------------:|:------:|
-| Linux 6.9.x    | Stable Support |
+| Linux 6.10.x   | Stable Support |
+| Linux 6.9.x    | End Of Life |
 | Linux 6.8.x    | End Of Life |
 | Linux 6.7.x    | End Of Life |
 | Linux 6.6.x    | [LTS Support](https://github.com/Nevuly/WSL2-Linux-Kernel-Rolling-LTS) |
