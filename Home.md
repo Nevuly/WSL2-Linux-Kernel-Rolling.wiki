@@ -46,6 +46,6 @@ tar -xzvf bzImage-**arch**-optional_install.tar.gz
 
 cd bzImage-**arch**-optional_install
 
-sudo ./optional-install.sh
+sudo ./optionals-install.sh
 
 ```
