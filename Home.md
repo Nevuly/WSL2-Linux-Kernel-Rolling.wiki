@@ -29,7 +29,7 @@ sudo ./addon-install.sh
 After execute installation script, please reboot your WSL2 system to load kernel modules correctly.
 
 ## 2. Install Additional Package using VHDX Image
-1. Download kernel additional package VHDX image from [releases page][releases-page].
+1. Download kernel additional package VHDX image from [releases page](https://github.com/Nevuly/WSL2-Linux-Kernel-Rolling/releases).
 2. Place it to somewhere appropriate. (e.g. `D:\WSL2\Kernel\bzImage-x86_64-addon.vhdx`)
 3. Save the `.wslconfig` in current user's home directory with following content:
 
