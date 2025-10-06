@@ -78,5 +78,31 @@ scoop install frostbite/wsl2-rolling-kernel-stable-addon
  * If you installed it via Scoop, you can use `scoop update *` in Powershell.
  * If you installed it manually, download it from [releases page][releases-page], and replace it.
 
+## 3. Use `ZFS` module (Only x86 platform)
+
+> [!WARNING]
+> To use the `ZFS` module, you must install the kernel addon package first!
+>
+> For installation instructions, please check section 2.
+
+> [!NOTE]
+> The `ZFS` module is supported on the x86 platform only!
+
+The `ZFS` module is located at the following path and is disabled by default:
+
+```bash
+/lib/modules/$(kernel_version)-WSL2-STABLE+/extra
+```
+
+To use it, you can enable it by entering the commands below:
+
+```bash
+sudo insmod /lib/modules/$(kernel_version)-WSL2-STABLE+/extra/spl.ko
+
+sudo insmod /lib/modules/$(kernel_version)-WSL2-STABLE+/extra/zfs.ko
+```
+
+This will work after you have installed the necessary `ZFS` packages in your Linux distributions.
+
 [releases-page]: https://github.com/Nevuly/WSL2-Linux-Kernel-Rolling/releases/latest
 [scoop-page]: https://scoop.sh/
