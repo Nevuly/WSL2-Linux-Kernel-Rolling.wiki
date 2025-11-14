@@ -26,7 +26,11 @@ kernel=the\\path\\to\\bzImage
 ```bash
 scoop bucket add frostbite https://github.com/Nevuly/frostbite
 
+# Install normal kernel version
 scoop install frostbite/wsl2-rolling-kernel-stable
+
+# Install Real-Time kernel version
+scoop install frostbite/wsl2-rolling-kernel-stable-rt
 ```
 
  * Scoop will automatically set kernel in `.wslconfig`.
@@ -69,7 +73,11 @@ kernelModules=the\\path\\to\\bzImage-addon.vhdx
 ```bash
 scoop bucket add frostbite https://github.com/Nevuly/frostbite
 
+# Install normal kernel version addon
 scoop install frostbite/wsl2-rolling-kernel-stable-addon
+
+# Install Real-Time kernel version addon
+scoop install frostbite/wsl2-rolling-kernel-stable-rt-addon
 ```
 
  * Scoop will automatically set kernel in `.wslconfig`.
