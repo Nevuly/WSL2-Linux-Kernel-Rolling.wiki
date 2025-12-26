@@ -102,9 +102,14 @@ The `ZFS` module is located at the following path and is disabled by default:
 To use it, you can enable it by entering the commands below:
 
 ```bash
-sudo insmod /lib/modules/$(kernel_version)-WSL2-STABLE+/extra/spl.ko
+# Update kernel module dependencies for load ZFS kernel module correctly.
+sudo depmod -a
 
-sudo insmod /lib/modules/$(kernel_version)-WSL2-STABLE+/extra/zfs.ko
+# Probe ZFS SPL driver
+sudo modprobe spl
+
+# Probe ZFS driver
+sudo modprobe zfs
 ```
 
 This will work after you have installed the necessary `ZFS` packages in your Linux distributions.
