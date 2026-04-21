@@ -53,7 +53,7 @@ scoop install frostbite/wsl2-rolling-kernel-stable-rt
 
 ### 2-1. Manual Installation
 1. Download kernel addon package from [releases page][releases-page].
-2. Place it to somewhere appropriate. (e.g. `D:\WSL2\Kernel\bzImage-x86_64-addon.vhdx`)
+2. Decompress and place it to somewhere appropriate. (e.g. `D:\WSL2\Kernel\bzImage-x86_64-addon.vhdx`)
 3. Save the `.wslconfig` in current user's home directory with following content:
 
 ```ini
@@ -82,9 +82,9 @@ scoop install frostbite/wsl2-rolling-kernel-stable-rt-addon
 
  * Scoop will automatically set kernel in `.wslconfig`.
 
-### 1-3. Update Kernel Addon Package
+### 2-3. Update Kernel Addon Package
  * If you installed it via Scoop, you can use `scoop update *` in Powershell.
- * If you installed it manually, download it from [releases page][releases-page], and replace it.
+ * If you installed it manually, download it from [releases page][releases-page], decompress and replace it.
 
 ## 3. Use `ZFS` module
 
